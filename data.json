@@ -1,0 +1,78 @@
+{
+  "site": {
+    "commissionStatus": "Open for commissions"
+  },
+  "builds": [
+    {
+      "title": "The Silent Monastery",
+      "description": "A misty sanctuary perched on a mountainside. Gothic arches meet morning fog. Built for quiet contemplation and moody screenshots.",
+      "year": "2025",
+      "tags": [
+        "Gothic",
+        "Atmospheric",
+        "Commission"
+      ],
+      "image": "images/monastery.jpg"
+    },
+    {
+      "title": "Neon District Apartment",
+      "description": "Cozy meets cyberpunk. A lived-in apartment with rain-streaked windows and the warm glow of neon signs bleeding through. Home in a dystopia.",
+      "year": "2024",
+      "tags": [
+        "Cyberpunk",
+        "Interior",
+        "Personal"
+      ],
+      "image": "images/cyberpunk.jpg"
+    },
+    {
+      "title": "Fogbound Harbor",
+      "description": "An old European fishing village wrapped in evening mist. Wooden boats, cobblestone streets, and lamplights fighting the fog.",
+      "year": "2024",
+      "tags": [
+        "Exterior",
+        "European",
+        "Commission"
+      ],
+      "image": "images/harbor.jpg"
+    }
+  ],
+  "games": [
+    {
+      "title": "Echoes of the Past",
+      "role": "Environment & Lighting",
+      "visits": "2.4M visits",
+      "image": "images/library.jpg"
+    },
+    {
+      "title": "Mountain Retreat RP",
+      "role": "Lead Builder",
+      "visits": "1.8M visits",
+      "image": "images/retreat.jpg"
+    },
+    {
+      "title": "Noir City Stories",
+      "role": "Environmental Design",
+      "visits": "890K visits",
+      "image": "images/alley.jpg"
+    },
+    {
+      "title": "The Forgotten Temple",
+      "role": "Prop Design",
+      "visits": "3.1M visits",
+      "image": "images/monastery.jpg"
+    },
+    {
+      "title": "Neon Override",
+      "role": "Level Design",
+      "visits": "1.1M visits",
+      "image": "images/cyberpunk.jpg"
+    },
+    {
+      "title": "Abyssal Depths",
+      "role": "Lighting & Atmosphere",
+      "visits": "540K visits",
+      "image": "images/harbor.jpg"
+    }
+  ]
+}
